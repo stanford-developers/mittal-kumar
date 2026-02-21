@@ -1,2 +1,0 @@
-# mittal-kumar
-biomedicl informatics
